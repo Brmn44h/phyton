@@ -1,0 +1,17 @@
+goblin_shop = {
+"z.lech": 100,
+"z.mani": 80,
+"svitok_skorosti": 150,
+"artefakt_magii": 300
+    }
+item = input("что хотите купить?:")
+quanity = int(input("Сколько хотите купить?:"))
+if item in goblin_shop:
+    total = goblin_shop[item] * quanity
+    if total > 500:
+        total *= 0.8
+    if quanity > 3:
+       quanity += 1
+    print("цена:", total, "количество:", quanity),
+else:
+    print("У меня такого нет, попробуй в другом месте!")
